@@ -1,0 +1,11 @@
+[package]
+name = "lazy-env"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15"
+log = "0.4"
+
+[dev-dependencies]
+env_logger = "0.11"
