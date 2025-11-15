@@ -5,12 +5,14 @@ Allows you to read environment variables and .env files at runtime directly in y
 Please ensure you are in the `lazy_env/examples` directory, as a .env file is provided there. Alternatively, you can create a new .env file in your current working directory and copy-paste the following content into it.
 
 ```env
+# .env
 PARSE_ADDR=192.168.1.1:80
 MUST_PROVIDE=provided
 ORIGIN_NAME=114514
 ```
 
 ```rust
+# main.rs
 use std::net::SocketAddr;
 use lazy_env::lazy_env;
 

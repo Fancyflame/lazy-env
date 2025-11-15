@@ -1,7 +1,11 @@
 [package]
 name = "lazy-env"
+description = "Read .env file and environment variables as static globals"
+documentation = "https://docs.rs/lazy-env"
 version = "0.1.0"
 edition = "2024"
+license-file = "LICENSE"
+repository = "https://github.com/Fancyflame/lazy-env.git"
 
 [dependencies]
 dotenvy = "0.15"

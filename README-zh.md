@@ -5,12 +5,14 @@
 请确保你处于`lazy_env/examples`目录下，因为那里提供有.env文件。或者您也可以在当前工作目录下新建一个.env文件，然后把下面的内容复制粘贴进去。
 
 ```env
+# .env
 PARSE_ADDR=192.168.1.1:80
 MUST_PROVIDE=provided
 ORIGIN_NAME=114514
 ```
 
 ```rust
+// main.rs
 use std::net::SocketAddr;
 use lazy_env::lazy_env;
 
